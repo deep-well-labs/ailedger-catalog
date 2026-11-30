@@ -44,7 +44,7 @@
       "name" : "AdGuard DNS"
     }
   ],
-  "issuedAt" : "2026-11-23T18:33:51Z",
+  "issuedAt" : "2026-11-30T21:48:13Z",
   "keyID" : "ledger-1",
   "schema" : 1,
   "vendors" : [
@@ -57,7 +57,7 @@
       ],
       "id" : "openai",
       "name" : "OpenAI",
-      "notes" : "api.openai.com confirmed from the API reference. chatgpt.com and oaiusercontent.com are listed in OpenAI's network-recommendations help article, which blocks automated fetching: confirm by opening it."
+      "notes" : "api.openai.com is named in the API reference. chatgpt.com and oaiusercontent.com are named in OpenAI's network-recommendations help article (fetched 2026-11-29)."
     },
     {
       "category" : "assistants",
@@ -125,7 +125,7 @@
       ],
       "id" : "microsoft-copilot",
       "name" : "Microsoft Copilot",
-      "notes" : "copilot.cloud.microsoft is named on Microsoft Learn. copilot.microsoft.com was seen only in a search snippet of the Learn allow list: confirm by hand. Never list cloud.microsoft, microsoft.com or bing.com."
+      "notes" : "copilot.cloud.microsoft is named on both cited Microsoft Learn pages. copilot.microsoft.com is still not named on either (re-fetched 2026-11-29): confirm by hand or drop. Never list cloud.microsoft, microsoft.com or bing.com."
     },
     {
       "category" : "assistants",
@@ -154,11 +154,12 @@
     {
       "category" : "assistants",
       "domains" : [
+        "pi.ai",
         "heypi.com"
       ],
       "id" : "pi",
       "name" : "Pi (Inflection)",
-      "notes" : "heypi.com is the only domain Inflection's own site names. pi.ai is likely current but unconfirmed; see the watchlist."
+      "notes" : "pi.ai is listed on indirect evidence: Inflection's pages carry hey.pi.ai (the app) and help.pi.ai (support) only as link targets, and no page text names pi.ai. Listing the apex rather than hey.pi.ai alone is a precision choice for the founder. heypi.com is the older domain, named on the press page, kept until it stops appearing."
     },
     {
       "category" : "assistants",
@@ -358,6 +359,33 @@
       "name" : "Stability AI"
     },
     {
+      "category" : "api-platforms",
+      "domains" : [
+        "api.novita.ai"
+      ],
+      "id" : "novita-ai",
+      "name" : "Novita AI",
+      "notes" : "The API host only; novita.ai also hosts the marketing site and model browser."
+    },
+    {
+      "category" : "api-platforms",
+      "domains" : [
+        "tokenfactory.nebius.com"
+      ],
+      "id" : "nebius-token-factory",
+      "name" : "Nebius Token Factory",
+      "notes" : "The Token Factory inference service only (API and console hosts). Never nebius.com, which is a general cloud."
+    },
+    {
+      "category" : "api-platforms",
+      "domains" : [
+        "inference.baseten.co"
+      ],
+      "id" : "baseten",
+      "name" : "Baseten",
+      "notes" : "The Model APIs host only. Per-deployment hosts and the apex baseten.co (marketing) are left out."
+    },
+    {
       "category" : "coding-tools",
       "domains" : [
         "cursor.sh",
@@ -432,10 +460,12 @@
     {
       "category" : "coding-tools",
       "domains" : [
-        "devin.ai"
+        "devin.ai",
+        "devinenterprise.com"
       ],
       "id" : "cognition-devin",
-      "name" : "Devin (Cognition)"
+      "name" : "Devin (Cognition)",
+      "notes" : "devinenterprise.com holds the equivalent hosts for Cognition Platform (enterprise) customers, per the same Devin Desktop troubleshooting FAQ (its list of domains to allowlist). Both domains also serve docs."
     },
     {
       "category" : "coding-tools",
@@ -562,7 +592,8 @@
         "synthesia.io"
       ],
       "id" : "synthesia",
-      "name" : "Synthesia"
+      "name" : "Synthesia",
+      "notes" : "The old docs source page now returns 404. The privacy policy text names synthesia.io only; its app, developer and docs hosts appear as navigation links, not in the text."
     },
     {
       "category" : "media",
@@ -602,7 +633,8 @@
         "fireflies.ai"
       ],
       "id" : "fireflies-ai",
-      "name" : "Fireflies.ai"
+      "name" : "Fireflies.ai",
+      "notes" : "The quickstart names api.fireflies.ai and app.fireflies.ai."
     },
     {
       "category" : "media",
@@ -618,7 +650,17 @@
         "jasper.ai"
       ],
       "id" : "jasper",
-      "name" : "Jasper"
+      "name" : "Jasper",
+      "notes" : "The authentication page names api.jasper.ai and app.jasper.ai; the apex also serves the marketing site."
+    },
+    {
+      "category" : "media",
+      "domains" : [
+        "higgsfield.ai"
+      ],
+      "id" : "higgsfield",
+      "name" : "Higgsfield",
+      "notes" : "An AI-only company; the docs name api.higgsfield.ai and console.higgsfield.ai."
     },
     {
       "category" : "llm-tooling",
@@ -627,7 +669,7 @@
       ],
       "id" : "langsmith",
       "name" : "LangSmith (LangChain)",
-      "notes" : "The subdomain only: langchain.com also hosts the company site and docs."
+      "notes" : "The subdomain only: langchain.com also hosts the company site and docs. The documented regional hosts (eu., apac., aws., azure.) are subdomains of it and already matched."
     },
     {
       "category" : "llm-tooling",
@@ -646,7 +688,17 @@
       "id" : "langfuse",
       "name" : "Langfuse",
       "notes" : "Also hosts docs and marketing; self-hosted instances use their own domains."
+    },
+    {
+      "category" : "llm-tooling",
+      "domains" : [
+        "api.braintrust.dev",
+        "api-eu.braintrust.dev"
+      ],
+      "id" : "braintrust",
+      "name" : "Braintrust",
+      "notes" : "US and EU API hosts only. The dashboard shares www.braintrust.dev with the marketing site, and self-hosted data planes have no fixed hostname. Evaluation and observability traffic, not a model call."
     }
   ],
-  "version" : 5
+  "version" : 6
 }
