@@ -1,4 +1,4 @@
-ledger-1 L27i1qVTzqAZ21oAivLyBPXObNtXjbpaFPLgfYLmNr89nvK6eRAkWEhJ1+rl4scGoT4S7KoewHO/MzIMVUWmCQ==
+ledger-1 SppFIb876XF+bojJbSEbFQwqIbIOHN8GvnlU8VoAaU+grFfGAqtxuyYT/0aBEl09M3OXd/JjCXRBXS77HgzSCA==
 {
   "encryptedDNS" : [
     {
@@ -22,7 +22,9 @@ ledger-1 L27i1qVTzqAZ21oAivLyBPXObNtXjbpaFPLgfYLmNr89nvK6eRAkWEhJ1+rl4scGoT4S7Ko
     {
       "category" : "encrypted-dns",
       "domains" : [
-        "dns.quad9.net"
+        "dns.quad9.net",
+        "dns10.quad9.net",
+        "dns11.quad9.net"
       ],
       "id" : "quad9",
       "name" : "Quad9"
@@ -30,7 +32,9 @@ ledger-1 L27i1qVTzqAZ21oAivLyBPXObNtXjbpaFPLgfYLmNr89nvK6eRAkWEhJ1+rl4scGoT4S7Ko
     {
       "category" : "encrypted-dns",
       "domains" : [
-        "doh.opendns.com"
+        "doh.opendns.com",
+        "dns.opendns.com",
+        "familyshield.opendns.com"
       ],
       "id" : "opendns",
       "name" : "OpenDNS"
@@ -39,13 +43,15 @@ ledger-1 L27i1qVTzqAZ21oAivLyBPXObNtXjbpaFPLgfYLmNr89nvK6eRAkWEhJ1+rl4scGoT4S7Ko
       "category" : "encrypted-dns",
       "domains" : [
         "dns.adguard-dns.com",
-        "dns.adguard.com"
+        "dns.adguard.com",
+        "family.adguard-dns.com",
+        "unfiltered.adguard-dns.com"
       ],
       "id" : "adguard-dns",
       "name" : "AdGuard DNS"
     }
   ],
-  "issuedAt" : "2026-11-30T21:48:13Z",
+  "issuedAt" : "2026-12-08T03:44:42Z",
   "keyID" : "ledger-1",
   "schema" : 1,
   "vendors" : [
@@ -77,8 +83,7 @@ ledger-1 L27i1qVTzqAZ21oAivLyBPXObNtXjbpaFPLgfYLmNr89nvK6eRAkWEhJ1+rl4scGoT4S7Ko
       "domains" : [
         "gemini.google.com",
         "generativelanguage.googleapis.com",
-        "aistudio.google.com",
-        "robinfrontend-pa.googleapis.com"
+        "aistudio.google.com"
       ],
       "id" : "google-gemini",
       "name" : "Google Gemini"
@@ -235,6 +240,52 @@ ledger-1 L27i1qVTzqAZ21oAivLyBPXObNtXjbpaFPLgfYLmNr89nvK6eRAkWEhJ1+rl4scGoT4S7Ko
       "notes" : "Covers Private Cloud Compute (cp4.cloudflare.com) and Apple Intelligence Extensions (apple-relay.apple.com) only; on-device inference makes no DNS queries. apple-relay.cloudflare.com and apple-relay.fastly-edge.com are left out because they also carry iCloud Private Relay and other non-AI Apple relay traffic."
     },
     {
+      "category" : "assistants",
+      "domains" : [
+        "manus.im",
+        "api.manus.ai"
+      ],
+      "id" : "manus",
+      "name" : "Manus",
+      "notes" : "An AI agent company. manus.im is the app and also serves marketing and blog; api.manus.ai is the documented API base. The bare manus.ai is not listed. No page names a host for the iOS app."
+    },
+    {
+      "category" : "assistants",
+      "domains" : [
+        "lumo.proton.me"
+      ],
+      "id" : "proton-lumo",
+      "name" : "Lumo (Proton)",
+      "notes" : "The dedicated Lumo host only; never proton.me. No page states which host the iOS app calls."
+    },
+    {
+      "category" : "assistants",
+      "domains" : [
+        "muse.ai"
+      ],
+      "id" : "meta-muse",
+      "name" : "Muse (Meta)",
+      "notes" : "Meta's launch post names muse.ai and the site is Meta's agent. The domain was formerly a video host, so old third-party embeds could still look it up."
+    },
+    {
+      "category" : "assistants",
+      "domains" : [
+        "venice.ai"
+      ],
+      "id" : "venice",
+      "name" : "Venice AI",
+      "notes" : "The API docs name venice.ai as the web app and api.venice.ai (a subdomain) as the API. The apex also serves marketing."
+    },
+    {
+      "category" : "assistants",
+      "domains" : [
+        "nomi.ai"
+      ],
+      "id" : "nomi",
+      "name" : "Nomi",
+      "notes" : "AI companion. Written as Nomi.ai on the vendor site; the apex also carries marketing and no API host is documented."
+    },
+    {
       "category" : "api-platforms",
       "domains" : [
         "huggingface.co"
@@ -387,6 +438,35 @@ ledger-1 L27i1qVTzqAZ21oAivLyBPXObNtXjbpaFPLgfYLmNr89nvK6eRAkWEhJ1+rl4scGoT4S7Ko
       "notes" : "The Model APIs host only. Per-deployment hosts and the apex baseten.co (marketing) are left out."
     },
     {
+      "category" : "api-platforms",
+      "domains" : [
+        "api.hyperbolic.ai"
+      ],
+      "id" : "hyperbolic",
+      "name" : "Hyperbolic",
+      "notes" : "Inference API host only. The console app.hyperbolic.ai also rents GPUs, and the apex serves marketing and docs, so neither is listed. The old api.hyperbolic.xyz is decommissioned."
+    },
+    {
+      "category" : "api-platforms",
+      "domains" : [
+        "api.siliconflow.com",
+        "cloud.siliconflow.com"
+      ],
+      "id" : "siliconflow",
+      "name" : "SiliconFlow",
+      "notes" : "API and console hosts; the apex serves marketing."
+    },
+    {
+      "category" : "api-platforms",
+      "domains" : [
+        "api.voyageai.com",
+        "ai.mongodb.com"
+      ],
+      "id" : "voyage-ai",
+      "name" : "Voyage AI (MongoDB)",
+      "notes" : "Embeddings and reranking APIs. ai.mongodb.com is a dedicated documented host; never mongodb.com."
+    },
+    {
       "category" : "coding-tools",
       "domains" : [
         "cursor.sh",
@@ -506,11 +586,43 @@ ledger-1 L27i1qVTzqAZ21oAivLyBPXObNtXjbpaFPLgfYLmNr89nvK6eRAkWEhJ1+rl4scGoT4S7Ko
     {
       "category" : "coding-tools",
       "domains" : [
-        "continue.dev"
+        "qoder.sh"
       ],
-      "id" : "continue",
-      "name" : "Continue",
-      "notes" : "A weak signal: most traffic goes to the user's configured provider."
+      "id" : "qoder",
+      "name" : "Qoder",
+      "notes" : "Evidence is indirect: the vendor FAQ names api1.qoder.sh, api2.qoder.sh and api3.qoder.sh as the hosts to reach; the bare qoder.sh is not named in text. The apex qoder.com serves marketing, docs and the forum and is not listed."
+    },
+    {
+      "category" : "coding-tools",
+      "domains" : [
+        "jules.google.com"
+      ],
+      "id" : "google-jules",
+      "name" : "Google Jules",
+      "notes" : "The sign-in host only. jules.googleapis.com sits under shared googleapis.com and is left out."
+    },
+    {
+      "category" : "coding-tools",
+      "domains" : [
+        "app.coderabbit.ai",
+        "ide.coderabbit.ai",
+        "cli.coderabbit.ai",
+        "app.eu.coderabbit.ai",
+        "ide.eu.coderabbit.ai",
+        "cli.eu.coderabbit.ai"
+      ],
+      "id" : "coderabbit",
+      "name" : "CodeRabbit",
+      "notes" : "App, IDE and CLI hosts, US and EU. The apex (marketing, docs) is left out."
+    },
+    {
+      "category" : "coding-tools",
+      "domains" : [
+        "ai-gateway.kilo.ai"
+      ],
+      "id" : "kilo-code",
+      "name" : "Kilo Code",
+      "notes" : "The model gateway host only. The apex serves marketing and docs."
     },
     {
       "category" : "media",
@@ -664,6 +776,100 @@ ledger-1 L27i1qVTzqAZ21oAivLyBPXObNtXjbpaFPLgfYLmNr89nvK6eRAkWEhJ1+rl4scGoT4S7Ko
       "notes" : "An AI-only company; the docs name api.higgsfield.ai and console.higgsfield.ai."
     },
     {
+      "category" : "media",
+      "domains" : [
+        "api.minimax.io"
+      ],
+      "id" : "minimax-hailuo",
+      "name" : "MiniMax (Hailuo)",
+      "notes" : "API host only. The apex minimax.io serves the marketing site; platform.minimax.io (docs and console) is not listed."
+    },
+    {
+      "category" : "media",
+      "domains" : [
+        "external.api.recraft.ai"
+      ],
+      "id" : "recraft",
+      "name" : "Recraft",
+      "notes" : "API host only. The apex recraft.ai also serves the marketing site and app."
+    },
+    {
+      "category" : "media",
+      "domains" : [
+        "api.murf.ai"
+      ],
+      "id" : "murf-ai",
+      "name" : "Murf AI",
+      "notes" : "API host only; its regional streaming hosts are subdomains. The apex murf.ai serves marketing and pricing."
+    },
+    {
+      "category" : "media",
+      "domains" : [
+        "wisprflow.ai"
+      ],
+      "id" : "wispr-flow",
+      "name" : "Wispr Flow",
+      "notes" : "AI dictation. The network page names wisprflow.ai as web app and account host; dictation API hosts are not published. wisprflow.com is named only as a download host and wildcard, so it is left out."
+    },
+    {
+      "category" : "media",
+      "domains" : [
+        "api.granola.ai"
+      ],
+      "id" : "granola",
+      "name" : "Granola",
+      "notes" : "AI meeting notes. The API host only (stream.api.granola.ai is a subdomain). The apex and notes.granola.ai also serve marketing and shared notes that non-users open."
+    },
+    {
+      "category" : "media",
+      "domains" : [
+        "kling.ai",
+        "api-singapore.klingai.com"
+      ],
+      "id" : "kling-ai",
+      "name" : "Kling AI",
+      "notes" : "The quick start names the API host and kling.ai for the developer platform. Other klingai.com hosts are not listed."
+    },
+    {
+      "category" : "media",
+      "domains" : [
+        "api.cartesia.ai",
+        "play.cartesia.ai"
+      ],
+      "id" : "cartesia",
+      "name" : "Cartesia",
+      "notes" : "Voice AI API and key console."
+    },
+    {
+      "category" : "media",
+      "domains" : [
+        "api.assemblyai.com",
+        "api.eu.assemblyai.com",
+        "streaming.eu.assemblyai.com"
+      ],
+      "id" : "assemblyai",
+      "name" : "AssemblyAI",
+      "notes" : "Speech-to-text API hosts, often called by other apps. The US streaming host was not confirmed and is not listed."
+    },
+    {
+      "category" : "media",
+      "domains" : [
+        "app-api.pixverse.ai"
+      ],
+      "id" : "pixverse",
+      "name" : "PixVerse",
+      "notes" : "The API host only. The web app and API platform hosts appear only as link targets."
+    },
+    {
+      "category" : "media",
+      "domains" : [
+        "api.hedra.com"
+      ],
+      "id" : "hedra",
+      "name" : "Hedra",
+      "notes" : "The API host only, so web-app use is not seen."
+    },
+    {
       "category" : "llm-tooling",
       "domains" : [
         "smith.langchain.com"
@@ -699,7 +905,35 @@ ledger-1 L27i1qVTzqAZ21oAivLyBPXObNtXjbpaFPLgfYLmNr89nvK6eRAkWEhJ1+rl4scGoT4S7Ko
       "id" : "braintrust",
       "name" : "Braintrust",
       "notes" : "US and EU API hosts only. The dashboard shares www.braintrust.dev with the marketing site, and self-hosted data planes have no fixed hostname. Evaluation and observability traffic, not a model call."
+    },
+    {
+      "category" : "llm-tooling",
+      "domains" : [
+        "aigw.portkey.ai"
+      ],
+      "id" : "portkey",
+      "name" : "Portkey",
+      "notes" : "AI gateway base URL only. app.portkey.ai (sign-in) and the apex are left out. Portkey is being acquired, so re-check the hosts next cycle."
+    },
+    {
+      "category" : "llm-tooling",
+      "domains" : [
+        "ai-gateway.vercel.sh"
+      ],
+      "id" : "vercel-ai-gateway",
+      "name" : "Vercel AI Gateway",
+      "notes" : "This exact host only; never vercel.sh or vercel.com."
+    },
+    {
+      "category" : "llm-tooling",
+      "domains" : [
+        "router.requesty.ai",
+        "router.eu.requesty.ai"
+      ],
+      "id" : "requesty",
+      "name" : "Requesty",
+      "notes" : "Model gateway hosts, global and EU. The dashboard and apex are left out."
     }
   ],
-  "version" : 6
+  "version" : 7
 }
