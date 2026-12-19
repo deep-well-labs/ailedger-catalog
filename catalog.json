@@ -50,7 +50,7 @@
       "name" : "AdGuard DNS"
     }
   ],
-  "issuedAt" : "2026-12-08T03:44:42Z",
+  "issuedAt" : "2026-12-19T16:43:45Z",
   "keyID" : "ledger-1",
   "schema" : 1,
   "vendors" : [
@@ -466,6 +466,22 @@
       "notes" : "Embeddings and reranking APIs. ai.mongodb.com is a dedicated documented host; never mongodb.com."
     },
     {
+      "category" : "api-platforms",
+      "domains" : [
+        "api.reka.ai"
+      ],
+      "id" : "reka",
+      "name" : "Reka"
+    },
+    {
+      "category" : "api-platforms",
+      "domains" : [
+        "api.writer.com"
+      ],
+      "id" : "writer",
+      "name" : "Writer (Palmyra)"
+    },
+    {
       "category" : "coding-tools",
       "domains" : [
         "cursor.sh",
@@ -869,6 +885,15 @@
       "notes" : "The API host only, so web-app use is not seen."
     },
     {
+      "category" : "media",
+      "domains" : [
+        "api.deepgram.com"
+      ],
+      "id" : "deepgram",
+      "name" : "Deepgram",
+      "notes" : "Speech-to-text API host. The apex is marketing and is left out."
+    },
+    {
       "category" : "llm-tooling",
       "domains" : [
         "smith.langchain.com"
@@ -932,7 +957,33 @@
       "id" : "requesty",
       "name" : "Requesty",
       "notes" : "Model gateway hosts, global and EU. The dashboard and apex are left out."
+    },
+    {
+      "category" : "llm-tooling",
+      "domains" : [
+        "api.tavily.com"
+      ],
+      "id" : "tavily",
+      "name" : "Tavily",
+      "notes" : "Search API for LLM agents. Dedicated API host only; the apex is left out."
+    },
+    {
+      "category" : "llm-tooling",
+      "domains" : [
+        "api.exa.ai"
+      ],
+      "id" : "exa",
+      "name" : "Exa",
+      "notes" : "AI search API. Dedicated API host only; the apex is left out."
+    },
+    {
+      "category" : "llm-tooling",
+      "domains" : [
+        "api.mem0.ai"
+      ],
+      "id" : "mem0",
+      "name" : "Mem0"
     }
   ],
-  "version" : 7
+  "version" : 8
 }
